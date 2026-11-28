@@ -13,7 +13,7 @@ wheels = [
 [[package]]
 name = "dsci522-dockerfile-practice"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "cowsay" },
     { name = "numpy" },
@@ -21,8 +21,8 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "cowsay", specifier = ">=6.1" },
-    { name = "numpy", specifier = ">=2.5.5" },
+    { name = "cowsay", specifier = "==6.1" },
+    { name = "numpy", specifier = "==2.5.5" },
 ]
 
 [[package]]
